@@ -4,6 +4,8 @@
 [![Test](https://img.shields.io/github/actions/workflow/status/matheus-souza/pos-install-linux/test.yml?label=test)](https://github.com/matheus-souza/pos-install-linux/actions/workflows/test.yml)
 [![Idempotence](https://img.shields.io/github/actions/workflow/status/matheus-souza/pos-install-linux/idempotence.yml?label=idempotence)](https://github.com/matheus-souza/pos-install-linux/actions/workflows/idempotence.yml)
 
+> **In English:** post-install scripts that set up a development machine after a clean Ubuntu 24.04 or Zorin OS 18 install, with one command. Each script is idempotent: running it twice changes nothing. GitHub Actions runs ShellCheck, a syntax check and an idempotence test (each install script runs twice on a clean runner) on every change.
+
 Scripts de pós-instalação para Linux (Zorin OS 18 / Ubuntu 24.04 Noble).
 
 Este repositório automatiza a instalação e configuração de programas após uma instalação limpa do sistema.
